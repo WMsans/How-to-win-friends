@@ -1,0 +1,195 @@
+{
+  "main": {
+    "id": "eb18a3f00c8ef8d7",
+    "type": "split",
+    "children": [
+      {
+        "id": "01c41c1d0c3580e5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e94a64a7f4bfccea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "第二篇 使人喜欢你的方法.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "第二篇 使人喜欢你的方法"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6c8e75a6e9689c04",
+    "type": "split",
+    "children": [
+      {
+        "id": "0bcbf80804535007",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e4b303eac8b47772",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1c92c073fac7702b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "12cebd911736f282",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bffb12aa08253b67",
+    "type": "split",
+    "children": [
+      {
+        "id": "f18ed4e3cd31bffb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "975acce32e9d428e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "第二篇 使人喜欢你的方法.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 第二篇 使人喜欢你的方法"
+            }
+          },
+          {
+            "id": "f64a61efa6db469b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "第二篇 使人喜欢你的方法.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 第二篇 使人喜欢你的方法"
+            }
+          },
+          {
+            "id": "88b857b59e8d5215",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5638f81b77033a92",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d40fa89f796dda7f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "第二篇 使人喜欢你的方法.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 第二篇 使人喜欢你的方法"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e94a64a7f4bfccea",
+  "lastOpenFiles": [
+    "销售员谈邮票.md",
+    "第一篇 待人的基本技巧.md",
+    "第二篇 使人喜欢你的方法.md",
+    "如欲采蜜，勿蹴蜂房.md",
+    "Welcome.md",
+    "人性的秘密"
+  ]
+}
